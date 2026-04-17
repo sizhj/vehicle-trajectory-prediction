@@ -1,0 +1,12 @@
+attrdict==2.0.0
+numpy==1.14.5
+Pillow==6.2.0
+pkg-resources==0.0.0
+six==1.11.0
+torch==0.4.0
+torchvision==0.2.1
+
+Dataset: zara1, Pred Len: 8, ADE: 0.23, FDE: 0.43
+Dataset: zara1, Pred Len: 8, ADE: 1.88, FDE: 3.32
+Dataset: zara1, Pred Len: 8, ADE: 2.86, FDE: 5.30
+
